@@ -1,0 +1,22 @@
+=== MIS APUNTES DE FLUTTER ===
+
+📱 Desarrollo de Software II
+📚 Guía de Aplicación N° 04 - ASSETS
+
+Temas importantes:
+✓ Assets e imágenes en Flutter
+✓ Configuración del pubspec.yaml
+✓ Carga de recursos en tiempo de ejecución
+✓ Widgets para mostrar imágenes
+✓ Lectura de archivos de texto
+
+Flutter permite incluir activos como:
+- Imágenes (JPEG, PNG, GIF, etc.)
+- Archivos de texto (JSON, TXT)
+- Archivos de configuración
+- Fuentes personalizadas
+
+📅 Fecha: 2026-I
+👨‍🏫 Docente: Yover Collantes Valer
+
+"La práctica constante lleva a la maestría"
